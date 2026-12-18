@@ -47,7 +47,7 @@
     "openclaw": "^2026.12.12",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "openclaw": {
     "extensions": [
