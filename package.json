@@ -30,10 +30,10 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsrs",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint src scripts",
+    "lint": "oxlint --type-check src scripts",
     "ci:version": "changeset version",
     "ci:publish": "npm run build && changeset publish && bun scripts/publish-clawhub.ts"
   },
@@ -47,7 +47,7 @@
     "openclaw": "^2026.12.15",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
-    "typescript": "^7.1.2"
+    "tsrs": "^7.1.0-rc.5"
   },
   "openclaw": {
     "extensions": [
