@@ -33,7 +33,7 @@
     "build": "tsrs",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint --type-check src scripts",
+    "lint": "knip && oxlint --type-check src scripts",
     "ci:version": "changeset version",
     "ci:publish": "npm run build && changeset publish && bun scripts/publish-clawhub.ts"
   },
@@ -44,6 +44,7 @@
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "@types/bun": "^1.4.5",
     "clawhub": "^0.28.0",
+    "knip": "^6.56.2",
     "openclaw": "^2026.12.15",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
