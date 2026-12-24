@@ -43,7 +43,7 @@
     "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "@types/bun": "^1.5.0",
-    "clawhub": "^0.28.0",
+    "clawhub": "^0.28.3",
     "knip": "^6.57.0",
     "openclaw": "^2026.12.16",
     "oxfmt": "^0.83.0",
